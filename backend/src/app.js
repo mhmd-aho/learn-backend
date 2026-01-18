@@ -4,7 +4,9 @@ const app = express();
 app.use(express.json());
 
 // routes import
-import userRoute from './routes/user.route.js';
+import userRouter from './routes/user.route.js';
+import postRouter from './routes/post.route.js'
 // routes declaration
-app.use('/api/v1/users', userRoute);
+app.use('/api/v1/users', userRouter);
+app.use('/api/v1/posts', postRouter);
 export default app;
